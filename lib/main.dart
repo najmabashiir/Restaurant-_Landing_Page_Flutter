@@ -11,23 +11,23 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         backgroundColor: Colors.deepPurpleAccent,
-      body:Column(
-        children: [
-          Card(
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(100)
-            ),
-            child: Container(
-              width: 500,
-              height: 500,
-              child: Image(image:AssetImage('images/fish.jpg'),
-                width: 20,
-                height: 20,
-              
+      body:Center(
+        child: Column(
+          children: [
+            Card(
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(100)
               ),
-            ),
-          )
-        ],
+              child: Container(
+                width: 500,
+                height: 500,
+                child: Image(image:AssetImage('images/fish.jpg'),
+
+                ),
+              ),
+            )
+          ],
+        ),
       ),
       ),
     );
