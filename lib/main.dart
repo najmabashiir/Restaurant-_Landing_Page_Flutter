@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
+
 void main() {
- runApp(MyApp());
+  runApp(const MyApp());
 }
+
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
@@ -10,25 +12,61 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        backgroundColor: Colors.deepPurpleAccent,
-      body:Center(
-        child: Column(
+        backgroundColor: Colors.purple,
+        body: Column(
+          mainAxisAlignment: MainAxisAlignment.start,
           children: [
-            Card(
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(100)
+            Center(
+              child: Card(
+                margin: EdgeInsets.only(top: 100),
+                shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(200)),
+                child: Padding(
+                  padding: const EdgeInsets.all(25.0),
+                  child: Image(
+                    alignment: Alignment.center,
+                    image: AssetImage('images/chickenn.png'),
+                    width: 200,
+                    height: 200,
+                  ),
+                ),
               ),
-              child: Container(
-                width: 500,
-                height: 500,
-                child: Image(image:AssetImage('images/fish.jpg'),
-
+            ),
+            SizedBox(
+              height: 20,
+            ),
+            Text(
+              'Enjoy your Food',
+              style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 40,
+                  fontWeight: FontWeight.bold),
+            ),
+            SizedBox(
+              height: 30,
+            ),
+            ElevatedButton(
+              style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.white,
+                  shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(50)
+                  )
+              ),
+              onPressed: () {},
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 65, vertical: 25),
+                child: Text(
+                  'Get Started',
+                  style: TextStyle(
+                      color: Colors.blue,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 20
+                  ),
                 ),
               ),
             )
           ],
         ),
-      ),
       ),
     );
   }
